@@ -51,7 +51,7 @@
     "lucide-react": "^0.488.0",
     "mapbox-gl": "^3.11.0",
     "motion": "^12.7.3",
-    "next": "15.3.0",
+    "next": "15.3.8",
     "next-progress": "^2.3.1",
     "next-themes": "^0.4.6",
     "react": "^19.0.0",
